@@ -1,0 +1,21 @@
+name: Windows build and test
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Build
+        run: dotnet build DevPulse.slnx --configuration Release
+      - name: Run regression and Windows smoke tests
+        run: dotnet run --project tests/DevPulse.Tests --configuration Release --no-build

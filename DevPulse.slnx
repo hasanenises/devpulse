@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/DevPulse.Core/DevPulse.Core.csproj" />
+  <Project Path="src/DevPulse.App/DevPulse.App.csproj" />
+  <Project Path="tests/DevPulse.Tests/DevPulse.Tests.csproj" />
+</Solution>
