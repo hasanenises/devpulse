@@ -16,7 +16,9 @@ DevPulse runs locally with a Turkish interface. No account, internet connection 
 
 ## Get started
 
-Open `DevPulse.slnx` in Visual Studio and launch **DevPulse.App**. The application requires Windows x64 and the .NET 10 SDK.
+[**Download DevPulse for Windows**](https://github.com/hasanenises/devpulse/releases/latest/download/DevPulse-Windows-x64.exe) and double-click the EXE to open the dashboard. No installation or separate .NET runtime is needed. Requires a 64-bit Windows PC.
+
+The current release is unsigned; Windows may show an unknown-publisher warning.
 
 ## Technologies
 
